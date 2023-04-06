@@ -15,7 +15,8 @@ For the record: you do not have to take his recommendation and start with _F91_.
 
 If you are are interested in getting into the Gundam Plastic Model kits (or "Gundpla" for short), watch this video.
 [Gunpla: The Ultimate Beginner's Guide](https://youtu.be/Idm7mt98enM)
-![image](https://user-images.githubusercontent.com/129714585/230444584-13bacaa6-38bd-4829-b556-f50c4d5803c6.png)
+
+[![image](https://user-images.githubusercontent.com/129714585/230444584-13bacaa6-38bd-4829-b556-f50c4d5803c6.png)](https://youtu.be/nos55zIbzlg)
 
 
 ## Possible _Gundam_ Starting Points
