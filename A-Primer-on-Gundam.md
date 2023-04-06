@@ -53,3 +53,18 @@ Watch the first episode [here.](https://youtu.be/IehG5wd8YfY)
 Watch the whole series [here.](https://9anime.to/watch/mobile-suit-gundam-the-witch-from-mercury.n3pkk/ep-1)
 
 ***
+
+### _Mobile Suite Gundam UC (Unicorn)_
+
+_The climax of the Universal Century_
+
+![image](https://user-images.githubusercontent.com/129714585/230482248-7b4c9556-54bc-437a-a9a8-eabecd81ef21.png)
+
+This is a potentially controversial pick as _Gundam Unicorn_ was meant to be the concluding chapter to the Universal Century saga.  Despite that, it's far enough removed from the original conflicts that it doesn't really spoil anything.  Neither does it feel completely divorced from its predecessors like _F91_ seems to.  There are plenty of returning characters and concepts that _Unicorn_ encourages exploring by checking out the stories that precede it.  
+
+This was my introduction to the Universal Century timeline.  I enjoyed _Unicorn_ so much that I started the original 1979 series immediately after I finished it--not because I felt like I was missing anything, but because this story instilled in me a burning desire to further explore all the stories that the Universal Century had to tell.
+
+I haven't even mentioned the art, animation, and soundtrack.  As expected for a 2010 OVA miniseries, all the stops were pulled in these departments.
+[![image](https://user-images.githubusercontent.com/129714585/230487272-7882b915-78f9-488d-9927-c1dfc907536a.png)](https://youtu.be/aISRl89gD5M)
+
+
