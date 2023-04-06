@@ -27,7 +27,7 @@ _Violence, Corporate Espionage, Lesbians_
 
 ![image](https://user-images.githubusercontent.com/129714585/230463557-3c611395-d44b-4ff8-acc0-4e2c213929b9.png)
 
-This was my first introduction to _Gundam_. It's the newest mainline series in the franchise and was created with newcomers to _Gundam_ in mind. It exists in its own self-contained timeline--no back-story bagage to contend with here. The show boasts magnificent animation and a modern-day art style. 
+This was my first introduction to _Gundam_. It's the newest mainline series in the franchise and was created with newcomers to _Gundam_ in mind. It exists in its own self-contained timeline--no back-story bagage to contend with here. The show boasts magnificent animation and a modern-day art style that backs an interesting story that somehow manages to balance mega corporations scheming on an interplanetary scale with life at a high school where giant robots are used to settle disputes between students.
 
 Pros:
 * +Beautiful art and animation;
