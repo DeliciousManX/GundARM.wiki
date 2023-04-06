@@ -66,5 +66,10 @@ This was my introduction to the Universal Century timeline.  I enjoyed _Unicorn_
 
 I haven't even mentioned the art, animation, and soundtrack.  As expected for a 2010 OVA miniseries, all the stops were pulled in these departments.
 [![image](https://user-images.githubusercontent.com/129714585/230487272-7882b915-78f9-488d-9927-c1dfc907536a.png)](https://youtu.be/aISRl89gD5M)
+The visuals are stunning, and Hiroyuki Sawano's soundtrack tenderly caresses the ears.
 
-
+Pros:
+* +amazing art and animation
+* +wonderful soundtrack
+* +a story to rival Homer's epics
+* +
