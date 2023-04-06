@@ -11,7 +11,7 @@ Start with this video:
 For the record: you do not have to take his recommendation and start with _F91_.  I found _F91_ to be a rather difficult starting point for reasons I will mention below. The video does a good job breaking down what _Gundam_ is about as a whole and does a good job setting expectations.
 
 ## Gunpla
-![image](https://user-images.githubusercontent.com/129714585/230444266-23d93797-6a92-4881-bb23-85475050ee19.png)
+[![image](https://user-images.githubusercontent.com/129714585/230444266-23d93797-6a92-4881-bb23-85475050ee19.png)](https://youtu.be/nos55zIbzlg)
 
 If you are are interested in getting into the Gundam Plastic Model kits (or "Gundpla" for short), watch this video.
 [Gunpla: The Ultimate Beginner's Guide](https://youtu.be/Idm7mt98enM)
