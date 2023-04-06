@@ -127,3 +127,22 @@ Watch _MSG III: Encounters in Space_ [here.](https://9anime.to/watch/mobile-suit
 
 ***
 
+### _Mobile Suit Gundam: The Origin_
+
+_Char Aznable definitely never betrayed anyone in his entire life, ever._
+
+![image](https://user-images.githubusercontent.com/129714585/230507174-552e385c-75c1-4b6c-8d80-34e1fa6d87f5.png)
+
+As recommended by youtuber Mother's Basement in his video titled ["Gundam: The Origin - A Gateway to Gundam Obsession",](https://youtu.be/y94JDZ-AYGc) you can definitely jump into the Universal Century here.  This prequel OVA tells the backstory of _O.G. Gundam_ series favorite and antagonist, Char Aznable.  It serves as an interesting character study that attempts to ground Char's personal motivation and actions during the One Year War.  
+
+Be warned, as with most villain backstories, this one is chock-full of tragedy and has an extremely heavy tone.
+
+It is also surprisingly light on mobile suit-related content, instead focusing on the characters integral to Char's upbringing and the Zeon uprising.
+
+I'm not going to do a pros and cons list because I haven't finished this one yet.  But from the 2 episodes I have watched, this one definitely seems like it's worth your while.
+
+_The Origin_ also has a made-for-TV recut called _Advent of the Red Comet_.  Due to my experience with _Unicorn_, I can not recommend this version.  Stick to the original OVAs.
+
+Watch _The Origin_ [here.](https://9anime.to/watch/mobile-suit-gundam-the-origin.52x0/ep-1)
+
+***
