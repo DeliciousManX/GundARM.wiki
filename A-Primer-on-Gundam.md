@@ -66,10 +66,20 @@ This was my introduction to the Universal Century timeline.  I enjoyed _Unicorn_
 
 I haven't even mentioned the art, animation, and soundtrack.  As expected for a 2010 OVA miniseries, all the stops were pulled in these departments.
 [![image](https://user-images.githubusercontent.com/129714585/230487272-7882b915-78f9-488d-9927-c1dfc907536a.png)](https://youtu.be/aISRl89gD5M)
-The visuals are stunning, and Hiroyuki Sawano's soundtrack tenderly caresses the ears.
+The visuals are stunning, and Hiroyuki Sawano's score tenderly caresses the ears.
 
 Pros:
 * +amazing art and animation
 * +wonderful soundtrack
 * +a story to rival Homer's epics
-* +
+* +quintessential _Gundam_ through and through
+* +just enough exposition to fill in new viewers on what's going on, but not so much that it drags the story down
+* +JP and EN voices are both very good
+
+Cons:
+* -_Gundam_ purists might judge you for watching this first
+* -the main antagonist calls himself "Full Frontal", which admittedly is a very silly name
+
+My recommendation: whether you watch this as your first Universal Century series, last, or somewhere in the middle, understand that there are 2 versions: the original OVA, and _Unicorn RE: 0096_.  I do not recommend watching _RE:0096_.  That series is a recut of the original into 22 TV-sized episodes. I watched a few episodes of _RE: 0096_ and felt like things were a bit off.  I switched back to the original cut and realized that _RE:0096_ skips some rather crucial details.  I think the recut also messes with the pacing quite a bit.  Do yourself a favor, just watch the original OVA.  It has 7 episodes that are 50-90 minutes each. 
+
+You can watch _Unicorn_ [here.](https://9anime.to/watch/mobile-suit-gundam-uc.52om/ep-1)  You can also watch it on Hulu.
