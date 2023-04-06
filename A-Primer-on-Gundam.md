@@ -115,5 +115,15 @@ Cons:
 
 My recommendation: I found this show extremely enjoyable to watch in English (the english dub is completely acceptable, a little cheesy at times, but I think this show has always been a little cheesy, so it's authentic) while I was cooking, doing laundry, or packing my bags for work.  Since the animation is simple, you don't have to concentrate on it to get the maximum enjoyment out of it like you would more modern productions with complex fight choreography and animation.  With that being said, don't be surprised if you find yourself stopping to pay attention to what's going on or setting aside time just to watch an episode or two.  This one definitely has its moments.
 
+There are also 3 compilation movies that recut the original show.  I can't recommend viewing these as I haven't seen a single one all the way through.  I've heard mixed reviews about them. Considering that compilation films tend to hurt how these stories are paced, I would say that I definitely lean more towards the original.  Definitely DO NOT watch the compilation films with English voices.  The EN dub of the movies actually outdates the dub of the TV show, and it's very stilted.
+
+Watch _MSG_ [here.](https://9anime.to/watch/mobile-suit-gundam.1nkv/ep-1)
+
+Watch _MSG I_ [here.](https://9anime.to/watch/mobile-suit-gundam-i.mqov/ep-1)
+
+Watch _MSG II: Soldiers of Sorrow_ [here.](https://9anime.to/watch/mobile-suit-gundam-ii-soldiers-of-sorrow.jjl2/ep-1)
+
+Watch _MSG III: Encounters in Space_ [here.](https://9anime.to/watch/mobile-suit-gundam-iii-encounters-in-space.kkm9/ep-1)
+
 ***
 
