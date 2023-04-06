@@ -117,6 +117,8 @@ My recommendation: I found this show extremely enjoyable to watch in English (th
 
 There are also 3 compilation movies that recut the original show.  I can't recommend viewing these as I haven't seen a single one all the way through.  I've heard mixed reviews about them. Considering that compilation films tend to hurt how these stories are paced, I would say that I definitely lean more towards the original.  Definitely DO NOT watch the compilation films with English voices.  The EN dub of the movies actually outdates the dub of the TV show, and it's very stilted.
 
+[![image](https://user-images.githubusercontent.com/129714585/230510482-01225fb3-300e-4e29-a41d-3bf16e59a832.png](https://youtu.be/A3_kdVt_gDQ)
+
 Watch _MSG_ [here.](https://9anime.to/watch/mobile-suit-gundam.1nkv/ep-1)
 
 Watch _MSG I_ [here.](https://9anime.to/watch/mobile-suit-gundam-i.mqov/ep-1)
