@@ -30,15 +30,15 @@ _Violence, Corporate Espionage, Lesbians_
 This was my first introduction to _Gundam_. It's the newest mainline series in the franchise and was created with newcomers to _Gundam_ in mind. It exists in its own self-contained timeline--no back-story bagage to contend with here. The show boasts magnificent animation and a modern-day art style. 
 
 Pros:
-+Beautiful art and animation;
-+epic sound track;
-+relatable characters;
-+riveting story;
-+a focus more on interpersonal conflicts rather than a grand conflict on an interplanetary scale as most Gundam shows seem to lean towards;
-+despite the smaller scale, still very "Gundam" at its core.
+* +Beautiful art and animation;
+* +epic sound track;
+* +relatable characters;
+* +riveting story;
+* +a focus more on interpersonal conflicts rather than a grand conflict on an interplanetary scale as most Gundam shows seem to lean towards;
+* +despite the smaller scale, still very "Gundam" at its core.
 
 Cons:
--the setting seems a bit contrived and cliche: The bulk of season 1 takes place in a high school-like setting, which if you watch a lot of anime might make your eyes roll.
+* -the setting seems a bit contrived and cliche: The bulk of season 1 takes place in a high school-like setting, which if you watch a lot of anime might make your eyes roll.
 
 My recommendation: watch the prologue episode first. If you like it, watch episode 1. And if you like both of those, keep watching. The prologue, episode 1, as well as many of the following episodes are free on YouTube.
 
@@ -46,3 +46,10 @@ If you don't like the prologue or episode 1, go watch something else. They are v
 
 Be warned, the transition from the prologue to episode 1 can be jarring, as the prologue is very heavy in tone, and episode 1 seems much more light-hearted in comparison.
 
+Watch the prologue [here.](https://youtu.be/5YGW2JRxWUU)
+
+Watch the first episode [here.](https://youtu.be/IehG5wd8YfY)
+
+Watch the whole series [here.](https://9anime.to/watch/mobile-suit-gundam-the-witch-from-mercury.n3pkk/ep-1)
+
+***
