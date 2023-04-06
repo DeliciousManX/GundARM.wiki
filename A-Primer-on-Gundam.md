@@ -85,3 +85,35 @@ My recommendation: whether you watch this as your first Universal Century series
 This is also a series that benefits from repeat viewings. Definitely return here after watching some of the other entries in the UC timeline.
 
 You can watch _Unicorn_ [here.](https://9anime.to/watch/mobile-suit-gundam-uc.52om/ep-1)  You can also watch it on Hulu.
+
+***
+
+### _Mobile Suit Gundam_
+
+_Why not just start at the beginning?_
+
+![image](https://user-images.githubusercontent.com/129714585/230495662-4b442da2-1c9b-4187-a124-6953c0216c79.png)
+
+Most _Gundam_ purists recommend starting here.  And I don't blame them.  The original 1979 series _Mobile Suit Gundam_ (also referred to as _Gundam 0079_, or as I like to call it _O.G. Gundam_) was the series that started it all.  If you can stomach the very dated animation, you will find a very nuanced story about the consequences of war, authentic character interactions, and the introduction of one of the most charismatic anime characters I've ever seen, Char Aznable.  His rivalry with series protagonist and Gundam Pilot Amuro Ray is one for the ages.  This is definitely a must-watch for those who want to eventually round out the Universal Century with _Char's Counterattack_.
+
+The reason I don't usually recommend starting here is that animation can be rather jank most of the time.  This show came out over 40 years ago, so that's no surprise. I wouldn't blame a viewer for finding the fights to be rather simple, underwhelming, or difficult to watch.
+
+This is also clearly meant to be a show aimed at a younger audience, as exhibited by the age of the main cast of characters, although the themes and subject matter are surprisingly adult.
+
+Despite it's flaws, however, I still really enjoyed _O.G. Gundam_.  Definitely give this one a shot.  
+
+Pros:
+* +a solid story that explores the heavy human cost of interplanetary warfare
+* +the Genesis of the _Gundam_ franchise
+* +provides a ton of context for the remainder of the Universal Century timeline
+* +Char Aznable is a hoot
+
+Cons:
+* -old animation is jank
+* -the score has some catchy jams, but has a bad habit of interrupting some tense moments with some cheesy tracks
+* -the pacing is a little off: sometimes a little too fast-paced, others a little too slow-paced
+
+My recommendation: I found this show extremely enjoyable to watch in English (the english dub is completely acceptable, a little cheesy at times, but I think this show has always been a little cheesy, so it's authentic) while I was cooking, doing laundry, or packing my bags for work.  Since the animation is simple, you don't have to concentrate on it to get the maximum enjoyment out of it like you would more modern productions with complex fight choreography and animation.  With that being said, don't be surprised if you find yourself stopping to pay attention to what's going on or setting aside time just to watch an episode or two.  This one definitely has its moments.
+
+***
+
