@@ -16,12 +16,17 @@ For the record: you do not have to take his recommendation and start with _F91_.
 If you are are interested in getting into the Gundam Plastic Model kits (or "Gundpla" for short), watch this video.
 [Gunpla: The Ultimate Beginner's Guide](https://youtu.be/Idm7mt98enM)
 
-[![image](https://user-images.githubusercontent.com/129714585/230444584-13bacaa6-38bd-4829-b556-f50c4d5803c6.png)](https://youtu.be/nos55zIbzlg)
+[![image](https://user-images.githubusercontent.com/129714585/230444584-13bacaa6-38bd-4829-b556-f50c4d5803c6.png)](https://youtu.be/Idm7mt98enM)
 
 
 ## Possible _Gundam_ Starting Points
 
 ### _Mobile Suit Gundam: The Witch From Mercury_
+
+_Violence, Corporate Espionage, Lesbians_
+
+![image](https://user-images.githubusercontent.com/129714585/230463557-3c611395-d44b-4ff8-acc0-4e2c213929b9.png)
+
 This was my first introduction to _Gundam_. It's the newest mainline series in the franchise and was created with newcomers to _Gundam_ in mind. It exists in its own self-contained timeline--no back-story bagage to contend with here. The show boasts magnificent animation and a modern-day art style. 
 
 Pros:
