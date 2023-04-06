@@ -82,4 +82,6 @@ Cons:
 
 My recommendation: whether you watch this as your first Universal Century series, last, or somewhere in the middle, understand that there are 2 versions: the original OVA, and _Unicorn RE: 0096_.  I do not recommend watching _RE:0096_.  That series is a recut of the original into 22 TV-sized episodes. I watched a few episodes of _RE: 0096_ and felt like things were a bit off.  I switched back to the original cut and realized that _RE:0096_ skips some rather crucial details.  I think the recut also messes with the pacing quite a bit.  Do yourself a favor, just watch the original OVA.  It has 7 episodes that are 50-90 minutes each. 
 
+This is also a series that benefits from repeat viewings. Definitely return here after watching some of the other entries in the UC timeline.
+
 You can watch _Unicorn_ [here.](https://9anime.to/watch/mobile-suit-gundam-uc.52om/ep-1)  You can also watch it on Hulu.
