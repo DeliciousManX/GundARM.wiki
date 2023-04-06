@@ -117,7 +117,7 @@ My recommendation: I found this show extremely enjoyable to watch in English (th
 
 There are also 3 compilation movies that recut the original show.  I can't recommend viewing these as I haven't seen a single one all the way through.  I've heard mixed reviews about them. Considering that compilation films tend to hurt how these stories are paced, I would say that I definitely lean more towards the original.  Definitely DO NOT watch the compilation films with English voices.  The EN dub of the movies actually outdates the dub of the TV show, and it's very stilted.
 
-[![image](https://user-images.githubusercontent.com/129714585/230510482-01225fb3-300e-4e29-a41d-3bf16e59a832.png](https://youtu.be/A3_kdVt_gDQ)
+[![image](https://user-images.githubusercontent.com/129714585/230510482-01225fb3-300e-4e29-a41d-3bf16e59a832.png)](https://youtu.be/A3_kdVt_gDQ)
 
 Watch _MSG_ [here.](https://9anime.to/watch/mobile-suit-gundam.1nkv/ep-1)
 
@@ -148,3 +148,26 @@ _The Origin_ also has a made-for-TV recut called _Advent of the Red Comet_.  Due
 Watch _The Origin_ [here.](https://9anime.to/watch/mobile-suit-gundam-the-origin.52x0/ep-1)
 
 ***
+
+### _Mobile Suit Gundam 0083: Stardust Memory_
+
+_Highway to the tears of time_
+
+![image](https://user-images.githubusercontent.com/129714585/230512889-c54063c0-d236-4aec-b419-12600a203d3a.png)
+
+This anime drips.  
+
+It oozes style.  
+
+Just watch this launch sequence:
+[![image](https://user-images.githubusercontent.com/129714585/230513187-2eea5958-2367-4307-9d5d-d8bd82eafb4b.png)](https://youtu.be/QxtIPTxqbaw)
+
+This OVA miniseries takes place after the events of _O.G. Gundam_ and serves as a prequel for _Zeta Gundam_.  Despite that, it's a self-contained story that is fairly beginner-friendly--introducing us to the zealous remnants of the defeated Zeon faction still bitter about the results of the One Year War.  
+
+I love this show.  Heavily inspired by the film _Top Gun_, which was extremely popular in Japan at the time, these OVAs tout some of the best visuals in the whole franchise as well as one bumpin' soundtrack that features one of the most 80s-inspired OPs I've ever seen.
+
+[![image](https://user-images.githubusercontent.com/129714585/230514006-81fa7ec4-c591-426c-a895-c9fb0aef83e9.png)](https://youtu.be/nJeUg1glX8k)
+
+
+
+
