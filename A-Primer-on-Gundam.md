@@ -170,7 +170,7 @@ I love this show.  Heavily inspired by the film _Top Gun_, which was extremely p
 
 My recommmendation: If you like that gritty early 90s anime OVA style, or Top Gun, or giant robot fights dripping with sakuga, this is a good one.
 
-Watch _0083: Stardust Memories_ [here.]'(my sketchy anime site seems to be down rn.  update later)
+Watch _0083: Stardust Memories_ [here.](https://9anime.to/watch/mobile-suit-gundam-0083-stardust-memory-dub.w8oo/ep-1)
 
 
 ***
