@@ -175,3 +175,12 @@ Watch _0083: Stardust Memories_ [here.]'(my sketchy anime site seems to be down 
 
 ***
 
+### _Mobile Suit Gundam: The Origin_ (Manga)
+
+[_Read, n-word, read!_](https://youtu.be/CUoitT-Qhmg)
+
+![](https://i.redd.it/lrj6r90rh8a81.jpg)
+
+This manga might be better than the anime.  Penned by series character designer Yoshikazu Yasuhiko, this manga series may very well be better than the original anime run. I've only read the first volume, and I've got to say, not only is it more detailed, it's also better paced, and the art is absolutely stunning.  If you feel so inclined to shell out nearly $30 per volume, you'll be happy to know the books are printed in hard cover on super high quality paper.  
+
+For those who don't feel like dropping over $360 for the whole 12 volume series, you can find the whole series [here].'(Looking for a site that hosts all 109 chapters of MSG:TO in color for free.  For now, check out [Comic Walker](https://comic-walker.com/contents/detail/KDCW_CW01000002020000_68/) which has the first 3 chapters for free)
