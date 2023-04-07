@@ -168,6 +168,10 @@ I love this show.  Heavily inspired by the film _Top Gun_, which was extremely p
 
 [![image](https://user-images.githubusercontent.com/129714585/230514006-81fa7ec4-c591-426c-a895-c9fb0aef83e9.png)](https://youtu.be/nJeUg1glX8k)
 
+My recommmendation: If you like that gritty early 90s anime OVA style, or Top Gun, or giant robot fights dripping with sakuga, this is a good one.
+
+Watch _0083: Stardust Memories_ [here.]'(my sketchy anime site seems to be down rn.  update later)
 
 
+***
 
